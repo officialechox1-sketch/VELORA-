@@ -1,0 +1,578 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#26382F">
+
+  <title>VELORA | Premium Fashion & Clothing</title>
+
+  <meta name="description" content="Discover contemporary fashion at VELORA. Explore premium clothing collections for men, women and kids.">
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <p>NEW SEASON. NEW STYLE. DISCOVER VELORA.</p>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-container">
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <a href="#home" class="brand-logo">
+        VELORA<span class="brand-dot">.</span>
+      </a>
+
+      <nav class="navbar" id="navbar">
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <button class="icon-btn" id="searchToggle" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist">
+          <i class="fa-regular fa-heart"></i>
+          <span class="count-badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn" id="cartToggle" aria-label="Shopping bag">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- SEARCH PANEL -->
+    <div class="search-panel" id="searchPanel">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Search fashion..."
+        aria-label="Search products"
+      >
+
+      <button id="searchClose" aria-label="Close search">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <img
+        class="hero-image"
+        src="hero-fashion.jpg"
+        alt="VELORA premium fashion collection"
+      >
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="hero-eyebrow">THE NEW COLLECTION</span>
+
+        <h1>Style Is A Way<br>To Say Who You Are.</h1>
+
+        <p>
+          Discover a world of refined fashion.
+          Designed for every moment, made for your individuality.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#shop" class="btn btn-primary">Shop Collection</a>
+          <a href="#about" class="btn btn-outline">Discover VELORA</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <span>SCROLL TO EXPLORE</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </div>
+
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+
+      <div class="benefit-item">
+        <i class="fa-solid fa-shirt"></i>
+        <div>
+          <strong>Premium Fashion</strong>
+          <span>Curated styles</span>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div>
+          <strong>Easy Delivery</strong>
+          <span>Convenient shopping</span>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <i class="fa-solid fa-star"></i>
+        <div>
+          <strong>Quality First</strong>
+          <span>Made to impress</span>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+          <strong>Customer Support</strong>
+          <span>Here to help</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section class="collections section-padding" id="collections">
+
+      <div class="section-heading">
+        <span class="section-subtitle">FIND YOUR STYLE</span>
+        <h2>Explore Collections</h2>
+        <p>Thoughtfully selected styles for every wardrobe.</p>
+      </div>
+
+      <div class="collection-grid">
+
+        <!-- MEN -->
+        <a href="#shop" class="collection-card" data-category="men">
+          <img src="product-3.jpg" alt="Men's forest green casual T-shirt">
+
+          <div class="collection-info">
+            <span>01 / MEN</span>
+            <h3>For Him</h3>
+            <p>Explore Collection <i class="fa-solid fa-arrow-right"></i></p>
+          </div>
+        </a>
+
+        <!-- WOMEN -->
+        <a href="#shop" class="collection-card" data-category="women">
+          <img src="product-4.jpg" alt="Women's elegant green dress">
+
+          <div class="collection-info">
+            <span>02 / WOMEN</span>
+            <h3>For Her</h3>
+            <p>Explore Collection <i class="fa-solid fa-arrow-right"></i></p>
+          </div>
+        </a>
+
+        <!-- KIDS -->
+        <a href="#shop" class="collection-card" data-category="kids">
+          <img src="product-8.jpg" alt="Kids forest green hoodie outfit">
+
+          <div class="collection-info">
+            <span>03 / KIDS</span>
+            <h3>For Little Ones</h3>
+            <p>Explore Collection <i class="fa-solid fa-arrow-right"></i></p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="shop-section section-padding" id="shop">
+
+      <div class="section-heading">
+        <span class="section-subtitle">THE VELORA EDIT</span>
+        <h2>Discover Our Products</h2>
+        <p>Find pieces that define your personal style.</p>
+      </div>
+
+      <!-- SHOP TOOLBAR -->
+      <div class="shop-toolbar">
+
+        <div class="category-filters">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="men">Men</button>
+          <button class="filter-btn" data-category="women">Women</button>
+          <button class="filter-btn" data-category="kids">Kids</button>
+        </div>
+
+        <div class="sort-container">
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="default">Featured</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+
+      </div>
+
+      <!-- PRODUCTS ARE RENDERED BY script.js -->
+      <div class="product-grid" id="productGrid"></div>
+
+      <div class="shop-bottom">
+        <p>Discover your next favourite look.</p>
+      </div>
+
+    </section>
+
+    <!-- PROMOTIONAL BANNER -->
+    <section class="promo-section">
+
+      <img
+        src="hero-fashion.jpg"
+        alt="VELORA fashion editorial"
+        loading="lazy"
+      >
+
+      <div class="promo-content">
+        <span class="section-subtitle">THE VELORA EXPERIENCE</span>
+
+        <h2>Wear Your<br>Confidence.</h2>
+
+        <p>
+          Fashion is not just what you wear.
+          It's how you express yourself.
+        </p>
+
+        <a href="#shop" class="btn btn-primary">Explore Now</a>
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section section-padding" id="about">
+
+      <div class="about-container">
+
+        <div class="about-image">
+          <img
+            src="product-6.jpg"
+            alt="VELORA contemporary fashion collection"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="about-content">
+          <span class="section-subtitle">OUR PHILOSOPHY</span>
+
+          <h2>Fashion Beyond Trends.</h2>
+
+          <p>
+            At VELORA, we believe personal style is an expression
+            of individuality. Our collections bring together
+            contemporary design, timeless inspiration and
+            everyday comfort.
+          </p>
+
+          <p>
+            From everyday essentials to statement pieces,
+            discover styles that make every moment yours.
+          </p>
+
+          <a href="#shop" class="text-link">
+            Explore Our Collection
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section" id="contact">
+
+      <div class="newsletter-content">
+        <span class="section-subtitle">STAY IN STYLE</span>
+
+        <h2>Join The VELORA Circle</h2>
+
+        <p>
+          Get updates about new arrivals, collections
+          and exclusive offers.
+        </p>
+
+        <form class="newsletter-form" id="newsletterForm">
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Enter your email address"
+            required
+            aria-label="Email address"
+          >
+
+          <button type="submit" class="btn btn-primary">
+            Subscribe
+          </button>
+        </form>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          VELORA<span class="brand-dot">.</span>
+        </a>
+
+        <p>
+          Discover your style.
+          Express your individuality.
+          Make every moment fashionable.
+        </p>
+
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="#" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+
+          <a href="#" aria-label="Pinterest">
+            <i class="fa-brands fa-pinterest-p"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">Our Story</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Customer Care</h3>
+        <a href="#contact">Contact Us</a>
+        <a href="#contact">Shipping Information</a>
+        <a href="#contact">Returns</a>
+        <a href="#contact">FAQs</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Our Promise</h3>
+        <a href="#about">Modern design</a>
+        <a href="#about">Quality fashion</a>
+        <a href="#about">Everyday confidence</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        © <span id="currentYear"></span> VELORA. All Rights Reserved.
+      </p>
+
+      <p class="demo-credit">
+        A demo project by
+        <a href="https://echox.co.in">ECHOX</a>
+      </p>
+    </div>
+
+  </footer>
+
+  <!-- DRAWER OVERLAY -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- CART DRAWER -->
+  <aside class="side-drawer cart-drawer" id="cartDrawer">
+
+    <div class="drawer-header">
+      <h3>Your Shopping Bag</h3>
+
+      <button class="drawer-close" id="cartClose" aria-label="Close cart">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="drawer-content" id="cartItems">
+      <!-- Cart items rendered by JavaScript -->
+    </div>
+
+    <div class="drawer-footer">
+
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+
+      <button class="checkout-btn" id="checkoutBtn">
+        Proceed to Checkout
+      </button>
+
+      <a href="#shop" class="continue-shopping" data-close-drawer>
+        Continue Shopping
+      </a>
+
+    </div>
+
+  </aside>
+
+  <!-- WISHLIST DRAWER -->
+  <aside class="side-drawer wishlist-drawer" id="wishlistDrawer">
+
+    <div class="drawer-header">
+      <h3>Your Wishlist</h3>
+
+      <button class="drawer-close" id="wishlistClose" aria-label="Close wishlist">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="drawer-content" id="wishlistItems">
+      <!-- Wishlist items rendered by JavaScript -->
+    </div>
+
+  </aside>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal-overlay" id="productModal">
+
+    <div class="modal-content product-modal-content">
+
+      <button class="modal-close" id="modalClose" aria-label="Close product">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div id="productModalContent">
+        <!-- Product details rendered by JavaScript -->
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal-overlay" id="checkoutModal">
+
+    <div class="modal-content checkout-modal-content">
+
+      <button class="modal-close" id="checkoutClose" aria-label="Close checkout">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="checkout-content">
+
+        <span class="section-subtitle">VELORA CHECKOUT</span>
+
+        <h2>Complete Your Order</h2>
+
+        <form id="checkoutForm">
+
+          <div class="form-group">
+            <label for="customerName">Full Name</label>
+            <input
+              type="text"
+              id="customerName"
+              name="name"
+              placeholder="Your full name"
+              autocomplete="name"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="customerEmail">Email Address</label>
+            <input
+              type="email"
+              id="customerEmail"
+              name="email"
+              placeholder="Your email address"
+              autocomplete="email"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="customerPhone">Phone Number</label>
+            <input
+              type="tel"
+              id="customerPhone"
+              name="phone"
+              placeholder="Your phone number"
+              autocomplete="tel"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="customerAddress">Delivery Address</label>
+            <textarea
+              id="customerAddress"
+              name="address"
+              placeholder="Enter your delivery address"
+              autocomplete="street-address"
+              required
+            ></textarea>
+          </div>
+
+          <div class="checkout-summary">
+            <span>Total Amount</span>
+            <strong id="checkoutTotal">₹0</strong>
+          </div>
+
+          <button type="submit" class="checkout-submit">
+            Place Demo Order
+          </button>
+
+          <p class="demo-notice">
+            This is a demonstration checkout.
+            No real payment will be processed.
+          </p>
+
+        </form>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMessage">Added successfully</span>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
